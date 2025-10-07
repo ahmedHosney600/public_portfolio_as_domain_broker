@@ -116,7 +116,7 @@ export const contactLinks = [
   },
   {
     name: "Twitter",
-    url: "https://img.icons8.com/?size=60w&id=60469&format=png",
+    url: "https://img.icons8.com/?size=40w&id=60469&format=png",
     link: "https://x.com/AhmedHosne90803",
   },
   {
