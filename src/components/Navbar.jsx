@@ -23,10 +23,10 @@ const Navbar = () => {
       name: "Services",
       route: "services",
     },
-    {
-      name: "Projects",
-      route: "projects",
-    },
+    // {
+    //   name: "Projects",
+    //   route: "projects",
+    // },
     {
       name: "Contact",
       route: "contact",

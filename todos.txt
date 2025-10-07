@@ -15,4 +15,5 @@ fix social links
 
 undone
 ========
+add subscribe list
 Integrate book appointment
