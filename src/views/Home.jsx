@@ -55,6 +55,7 @@ const Home = () => {
   return (
     <section
       id="home"
+      name="home"
       className="relative overflow-hidden min-h-screen flex flex-col justify-center pt-24 md:pt-16 items-center min-h-[80vh]" // ✅ top padding ensures no cropping
       style={{
         backgroundImage: `url(${background})`,
