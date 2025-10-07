@@ -54,7 +54,7 @@ const About = () => {
             A bit about me
           </h3>
 
-          <p className="text-justify text-gray-900 dark:text-gray-300">
+          <p className="text-justify dark:text-gray-300">
             I’m a domain broker and investor with a deep understanding of domain
             markets, valuation, acquisitions, and monetization strategies. Over
             the years, I’ve built and managed a curated portfolio of premium
