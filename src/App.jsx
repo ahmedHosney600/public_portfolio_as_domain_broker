@@ -20,7 +20,7 @@ function App() {
     <ThemeProvider>
       <>
         {!loading ? (
-          <div>
+          <div class="light">
             <Navbar />
             <Home />
             <About />
