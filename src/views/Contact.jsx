@@ -1,4 +1,4 @@
-import React, { useContext } from "react";
+import React, { useContext, useEffect } from "react";
 import { contactLinks } from "../constants";
 import { ThemeContext } from "../themeProvider";
 import { motion } from "framer-motion";
@@ -6,12 +6,15 @@ import { motion } from "framer-motion";
 const Contact = () => {
   const theme = useContext(ThemeContext);
   const darkMode = theme.state.darkMode;
-
+  // let isInitial = true;
+  // useEffect(() => {
+  //   isInitial = false;
+  // }, []);
   return (
     <div
       id="contact"
       className={
-        darkMode ? "bg-gray-100 pt-24" : "bg-black pt-24 pb-16 text-white"
+        darkMode ? "bg-gray-100 pt-24" : "bg-gray-900 pt-24 pb-16 text-white"
       }
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -30,14 +33,16 @@ const Contact = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-8 text-xl leading-relaxed text-gray-900 dark:text-gray-300 max-w-3xl mx-auto"
+          className={`mt-8 text-xl leading-relaxed max-w-3xl mx-auto `}
         >
-          Have a domain you want to sell? Looking to acquire a strategic name?
-          Or just want to understand the value of your domain portfolio?
-          <br />
-          <br />
-          I’m always open to discussing new opportunities and helping brands and
-          entrepreneurs own a better domain future.
+          <span>
+            Have a domain you want to sell? Looking to acquire a strategic name?
+            Or just want to understand the value of your domain portfolio?
+            <br />
+            <br />
+            I’m always open to discussing new opportunities and helping brands
+            and entrepreneurs own a better domain future.
+          </span>
         </motion.p>
 
         {/* Contact Details */}
@@ -83,7 +88,13 @@ const Contact = () => {
                   whileHover={{ scale: 1.2 }}
                   className="mx-3"
                 >
-                  <img src={el.url} alt={el.name} className="w-8 h-8" />
+                  <img
+                    src={el.url}
+                    alt={el.name}
+                    className={`${
+                      el.name == "Twitter" ? "w-16 h-16" : "w-8 h-8"
+                    }`}
+                  />
                 </motion.a>
               ))}
             </ul>
@@ -95,7 +106,7 @@ const Contact = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-16 text-lg text-gray-500 dark:text-gray-400"
+          className="mt-16 text-lg "
         >
           Let’s build something valuable — one domain at a time.
         </motion.div>

@@ -17,23 +17,21 @@ function App() {
   }, []);
 
   return (
-    <ThemeProvider>
-      <>
-        {!loading ? (
-          <div class="light">
-            <Navbar />
-            <Home />
-            <About />
-            {/* <Technologies /> */}
-            <Services />
-            {/* <Projects /> */}
-            <Contact />
-          </div>
-        ) : (
-          <LoadingScreen />
-        )}
-      </>
-    </ThemeProvider>
+    <>
+      {!loading ? (
+        <div>
+          <Navbar />
+          <Home />
+          <About />
+          {/* <Technologies /> */}
+          <Services />
+          {/* <Projects /> */}
+          <Contact />
+        </div>
+      ) : (
+        <LoadingScreen />
+      )}
+    </>
   );
 }
 

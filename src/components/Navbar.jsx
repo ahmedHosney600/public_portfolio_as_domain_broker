@@ -60,7 +60,7 @@ const Navbar = () => {
                   : "text-xl font-medium text-decoration-none whitespace-nowrap text-white"
               }
             >
-              <img src={logo} class="h-[3rem] rounded-[4px]" />
+              <img src={logo} className="h-[3rem] rounded-[4px]" />
             </a>
           </div>
           <div className="hidden justify-between items-center w-full md:flex md:w-auto ">

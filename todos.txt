@@ -15,5 +15,6 @@ fix social links
 
 undone
 ========
+make twitter work with light and dark mode(2 icons)
 add subscribe list
 Integrate book appointment

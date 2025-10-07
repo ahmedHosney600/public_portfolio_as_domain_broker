@@ -61,7 +61,7 @@ const About = () => {
             domains and facilitated high-value domain transactions for clients
             across industries.
           </p> */}
-          <p className="text-justify text-gray-800 dark:text-gray-200 md:text-gray-700 md:dark:text-gray-300">
+          <p className="text-justify">
             I’m a domain broker and investor with a deep understanding of domain
             markets, valuation, acquisitions, and monetization strategies. Over
             the years, I’ve built and managed a curated portfolio of premium
@@ -72,10 +72,7 @@ const About = () => {
           {/* Strengths List */}
           <ul className="mt-8 space-y-4 pl-4 border-l-4 border-blue-500">
             {strengths.map((item, i) => (
-              <li
-                key={i}
-                className="flex items-start space-x-3 text-gray-700 dark:text-gray-200"
-              >
+              <li key={i} className="flex items-start space-x-3 ">
                 <span className="text-blue-500 text-xl">✅</span>
                 <span>
                   <strong>{item.boldText}</strong> {item.normalText}
@@ -84,7 +81,7 @@ const About = () => {
             ))}
           </ul>
 
-          <p className="mt-8 text-gray-900 dark:text-gray-300">
+          <p className="mt-8">
             Whether you’re seeking a memorable brand domain, looking to divest,
             or want to understand the hidden value in your domain holdings — I
             can help.

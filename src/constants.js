@@ -108,15 +108,16 @@ export const contactLinks = [
     url: "https://img.icons8.com/doodle/40/000000/instagram-new--v2.png",
     link: "https://www.instagram.com/ahmedhosney.top/",
   },
-  {
-    name: "Twitter",
-    url: "https://img.icons8.com/?size=40&id=phOKFKYpe00C&format=png",
-    link: "https://x.com/AhmedHosne90803",
-  },
+
   {
     name: "LinkedIn",
     url: "https://img.icons8.com/doodle/40/000000/linkedin--v2.png",
     link: "https://www.linkedin.com/in/ahmedhosneydomains/",
+  },
+  {
+    name: "Twitter",
+    url: "https://img.icons8.com/?size=60w&id=60469&format=png",
+    link: "https://x.com/AhmedHosne90803",
   },
   {
     name: "whatsApp",
