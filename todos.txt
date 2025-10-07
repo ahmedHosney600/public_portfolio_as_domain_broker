@@ -1,0 +1,18 @@
+done
+=====
+fix Name
+fix copy hero description
+remove resume and add Contact Me
+fix resume
+fix copy aboutme
+remove copy technologies and tools
+remove Copy Projects
+fix Copy Services
+fix Copy Contact me
+fix Copy Footer
+Fix any css problem
+fix social links
+
+undone
+========
+Integrate book appointment
