@@ -54,7 +54,7 @@ const About = () => {
             A bit about me
           </h3>
 
-          <p className="text-justify text-gray-600 dark:text-gray-300">
+          <p className="text-justify text-gray-900 dark:text-gray-300">
             I’m a domain broker and investor with a deep understanding of domain
             markets, valuation, acquisitions, and monetization strategies. Over
             the years, I’ve built and managed a curated portfolio of premium
@@ -77,7 +77,7 @@ const About = () => {
             ))}
           </ul>
 
-          <p className="mt-8 text-gray-600 dark:text-gray-300">
+          <p className="mt-8 text-gray-900 dark:text-gray-300">
             Whether you’re seeking a memorable brand domain, looking to divest,
             or want to understand the hidden value in your domain holdings — I
             can help.

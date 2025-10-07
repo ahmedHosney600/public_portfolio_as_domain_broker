@@ -30,7 +30,7 @@ const Contact = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-8 text-xl leading-relaxed text-gray-600 dark:text-gray-300 max-w-3xl mx-auto"
+          className="mt-8 text-xl leading-relaxed text-gray-900 dark:text-gray-300 max-w-3xl mx-auto"
         >
           Have a domain you want to sell? Looking to acquire a strategic name?
           Or just want to understand the value of your domain portfolio?
