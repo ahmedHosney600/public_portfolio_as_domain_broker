@@ -88,13 +88,7 @@ const Contact = () => {
                   whileHover={{ scale: 1.2 }}
                   className="mx-3"
                 >
-                  <img
-                    src={el.url}
-                    alt={el.name}
-                    className={`${
-                      el.name == "Twitter" ? "w-16 h-16" : "w-8 h-8"
-                    }`}
-                  />
+                  <img src={el.url} alt={el.name} className={`${"w-8 h-8"}`} />
                 </motion.a>
               ))}
             </ul>
