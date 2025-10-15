@@ -133,14 +133,13 @@ const Home = () => {
 
           {/* CTA Button */}
           <div className="pb-8 mt-10 flex justify-center md:justify-start">
-            <Link
-              to="contact"
-              smooth={true}
-              duration={600}
+            <a
+              href="https://www.atom.com/domain-portfolio/ahmedhosney/2934148"
+              target="_blank"
               className="cursor-pointer inline-block px-10 py-4 text-lg font-semibold rounded-lg bg-blue-500 text-white hover:bg-blue-600 transition-all shadow-md hover:shadow-blue-400/40"
             >
-              Get in Touch
-            </Link>
+              Get Your Next Domain
+            </a>
           </div>
         </motion.div>
         {width > 768 && HeroImageComponent}
