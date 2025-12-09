@@ -122,7 +122,7 @@ export const contactLinks = [
   {
     name: "whatsApp",
     url: "https://img.icons8.com/?size=40&id=99g_nik1bya1&format=png",
-    link: "https://wa.me/+201500339833",
+    link: "https://wa.me/+201500488446",
   },
 ];
 

@@ -69,10 +69,10 @@ const Contact = () => {
           <div>
             <h3 className="text-2xl font-semibold text-blue-500">Email</h3>
             <a
-              href="mailto:contact@ahmedhosney.top"
+              href="mailto:ahmed@ahmedhosney.top"
               className="block mt-3 text-lg font-medium hover:text-blue-400 transition"
             >
-              contact@ahmedhosney.top
+              ahmed@ahmedhosney.top
             </a>
           </div>
 
